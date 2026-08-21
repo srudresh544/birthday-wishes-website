@@ -1,0 +1,55 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday 🎂</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="background-video">
+    <source src="{% static 'video/intro.mp4' %}" type="video/mp4">
+</video>
+
+    <!-- Dark Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Birthday Content -->
+    <div class="birthday-container">
+
+        <div class="card">
+
+            <div class="emoji">🎂</div>
+
+            <h1>Happy Birthday!</h1>
+
+            <p>Let's make your birthday special ✨</p>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <button type="submit">
+                    Continue 🎁
+                </button>
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
