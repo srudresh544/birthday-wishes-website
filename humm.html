@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Only For You 🌸</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: Georgia, serif;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #ffe4ef,
+        #fff7d6,
+        #e5f8e8
+    );
+
+    color: #6d5962;
+}
+
+/* =========================
+   FALLING FLOWERS
+========================= */
+
+.flower {
+    position: fixed;
+    top: -50px;
+
+    font-size: 25px;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+
+    from {
+        transform:
+            translateY(-50px)
+            rotate(0deg);
+    }
+
+    to {
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+    }
+
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+
+.container {
+
+    width: 92%;
+    max-width: 520px;
+
+    margin: 25px auto;
+
+    padding: 40px 25px 50px;
+
+    background: rgba(255,255,255,0.72);
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 15px 50px
+        rgba(180,100,130,0.2);
+
+    backdrop-filter: blur(10px);
+
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.small {
+
+    color: #b85b7a;
+
+    letter-spacing: 5px;
+
+    font-size: 12px;
+
+}
+
+.flower-big {
+
+    font-size: 75px;
+
+    margin: 10px;
+
+    animation:
+        breathe 2s
+        infinite
+        ease-in-out;
+
+}
+
+@keyframes breathe {
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+h1 {
+
+    color: #c94f7c;
+
+    font-size: 52px;
+
+    margin: 10px 0;
+
+}
+
+h2 {
+
+    color: #75505f;
+
+    font-weight: normal;
+
+    font-size: 24px;
+
+}
+
+.message {
+
+    color: #6d5962;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+
+    margin-top: 20px;
+
+    border: none;
+
+    padding: 16px 30px;
+
+    border-radius: 35px;
+
+    background: #e982a6;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-family: Georgia, serif;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 7px 20px
+        rgba(200,80,120,.25);
+
+    transition: .3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.06);
+
+}
+
+button:active {
+
+    transform: scale(.95);
+
+}
+
+/* =========================
+   SURPRISE SECTION
+========================= */
+
+#surprise {
+
+    display: none;
+
+    margin-top: 35px;
+
+    animation:
+        appear 1s ease;
+
+}
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+/* =========================
+   SURPRISE TITLE
+========================= */
+
+.surprise-title {
+
+    color: #75505f;
+
+    font-size: 27px;
+
+    margin-top: 20px;
+
+}
+
+.bloom {
+
+    color: #df5b89;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin: 15px 0;
+
+}
+
+/* =========================
+   GARDEN
+========================= */
+
+.garden {
+
+    position: relative;
+
+    margin-top: 30px;
+
+    min-height: 470px;
+
+    padding-top: 35px;
+
+    border-radius: 35px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        to bottom,
+        #fff8f6,
+        #fffaf0 40%,
+        #dff3d5 70%,
+        #b9dda6
+    );
+
+}
+
+/* =========================
+   BUTTERFLIES
+========================= */
+
+.butterfly {
+
+    position: absolute;
+
+    font-size: 30px;
+
+    animation:
+        butterfly 4s
+        infinite
+        ease-in-out;
+
+}
+
+.butterfly.one {
+
+    top: 35px;
+
+    left: 25px;
+
+}
+
+.butterfly.two {
+
+    top: 80px;
+
+    right: 25px;
+
+    animation-delay: 1s;
+
+}
+
+@keyframes butterfly {
+
+    0%,100% {
+
+        transform:
+            translate(0,0)
+            rotate(-5deg);
+
+    }
+
+    50% {
+
+        transform:
+            translate(10px,-15px)
+            rotate(8deg);
+
+    }
+
+}
+
+/* =========================
+   LEFT SIGN
+========================= */
+
+.sign {
+
+    position: absolute;
+
+    top: 105px;
+
+    left: 15px;
+
+    background: #e9c899;
+
+    color: #73513e;
+
+    padding: 13px 16px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    transform: rotate(-4deg);
+
+    box-shadow:
+        0 6px 12px
+        rgba(100,80,50,.15);
+
+}
+
+/* =========================
+   RIGHT SIGN
+========================= */
+
+.shine {
+
+    position: absolute;
+
+    top: 110px;
+
+    right: 10px;
+
+    background: #ffe5df;
+
+    border: 2px solid #f3c7bd;
+
+    color: #76565d;
+
+    padding: 11px 13px;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+
+    transform: rotate(4deg);
+
+}
+
+/* =========================
+   FLOWER
+========================= */
+
+.flower-pot {
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 80px;
+
+    transform: translateX(-50%);
+
+}
+
+.tulip {
+
+    font-size: 115px;
+
+    animation:
+        bloomFlower 3s
+        infinite
+        ease-in-out;
+
+}
+
+@keyframes bloomFlower {
+
+    0%,100% {
+
+        transform:
+            scale(1)
+            rotate(-2deg);
+
+    }
+
+    50% {
+
+        transform:
+            scale(1.08)
+            rotate(2deg);
+
+    }
+
+}
+
+.pot {
+
+    width: 120px;
+
+    height: 70px;
+
+    margin-top: -25px;
+
+    background:
+        linear-gradient(
+            #f783a7,
+            #e96994
+        );
+
+    border-radius:
+        10px
+        10px
+        35px
+        35px;
+
+    position: relative;
+
+}
+
+.pot::after {
+
+    content: "♡";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 15px;
+
+    transform:
+        translateX(-50%);
+
+    color: white;
+
+    font-size: 38px;
+
+}
+
+/* =========================
+   WATERING CAN
+========================= */
+
+.watering {
+
+    position: absolute;
+
+    right: 15px;
+
+    bottom: 70px;
+
+    font-size: 55px;
+
+    animation:
+        water 3s
+        infinite
+        ease-in-out;
+
+}
+
+@keyframes water {
+
+    50% {
+
+        transform:
+            rotate(8deg)
+            translateY(-5px);
+
+    }
+
+}
+
+/* =========================
+   NOTE
+========================= */
+
+.note {
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 15px;
+
+    transform:
+        translateX(-50%);
+
+    width: 85%;
+
+    padding: 15px;
+
+    background: #fff5ed;
+
+    border: 2px solid #f2c8bf;
+
+    border-radius: 18px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+}
+
+/* =========================
+   FINAL MESSAGE
+========================= */
+
+.final {
+
+    margin-top: 25px;
+
+    color: #c94f7c;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+}
+
+/* =========================
+   MAGIC EMOJIS
+========================= */
+
+.magic {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 99999;
+
+    animation:
+        magicFall
+        2.5s
+        ease-out
+        forwards;
+
+}
+
+@keyframes magicFall {
+
+    0% {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            rotate(0deg)
+            scale(1);
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+        transform:
+            translateY(-70px)
+            rotate(180deg)
+            scale(1.3);
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(180px)
+            rotate(360deg)
+            scale(.6);
+
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:400px) {
+
+    .container {
+
+        width: 94%;
+
+        padding:
+            30px 18px 40px;
+
+    }
+
+    h1 {
+
+        font-size: 45px;
+
+    }
+
+    h2 {
+
+        font-size: 21px;
+
+    }
+
+    .message {
+
+        font-size: 16px;
+
+    }
+
+    .sign {
+
+        left: 7px;
+
+        font-size: 11px;
+
+    }
+
+    .shine {
+
+        right: 7px;
+
+        font-size: 11px;
+
+    }
+
+    .tulip {
+
+        font-size: 95px;
+
+    }
+
+    .pot {
+
+        width: 105px;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     BACKGROUND FLOWERS
+========================= -->
+
+<div class="flower"
+style="left:5%;animation-duration:8s;">
+🌸
+</div>
+
+<div class="flower"
+style="left:18%;animation-duration:11s;">
+🌷
+</div>
+
+<div class="flower"
+style="left:32%;animation-duration:9s;">
+🌼
+</div>
+
+<div class="flower"
+style="left:48%;animation-duration:13s;">
+🌸
+</div>
+
+<div class="flower"
+style="left:63%;animation-duration:10s;">
+🌷
+</div>
+
+<div class="flower"
+style="left:78%;animation-duration:12s;">
+🌺
+</div>
+
+<div class="flower"
+style="left:92%;animation-duration:9s;">
+🌼
+</div>
+
+
+<!-- =========================
+     MAIN CARD
+========================= -->
+
+<div class="container">
+
+    <div class="small">
+        A LITTLE thing
+    </div>
+
+
+    <div class="flower-big">
+        🌸
+    </div>
+
+
+    <h1>
+    Hello 🤗 
+    </h1>
+
+
+    <h2>
+        boring site done by me hehe😁 ✨
+    </h2>
+
+
+    <p class="message">
+
+        I wanted to make something a little
+        different...
+
+        <br>
+
+        something simple, cute and special. 🌷
+
+        <br><br>
+
+        So I made this tiny garden just for timepass. 🌸
+
+    </p>
+
+
+    <!-- BUTTON -->
+
+    <button id="surpriseButton"
+            onclick="showSurprise()">
+
+        click here
+
+    </button>
+
+
+    <!-- =========================
+         SURPRISE
+    ========================= -->
+
+    <div id="surprise">
+
+
+        <div style="font-size:28px;">
+            ✨ 💗 ✨
+        </div>
+
+
+        <div class="surprise-title">
+            सिर्फ़ तुम्हारे लिए... 💗...
+        </div>
+
+
+        <div class="bloom">
+            You made it bloom! 🌸✨
+        </div>
+
+
+        <p class="message">
+
+            Thank you for being so
+
+            <br>
+
+            <b style="color:#df5b89;">
+                incredibly you 💖
+            </b>
+
+        </p>
+
+
+        <!-- GARDEN -->
+
+        <div class="garden">
+
+
+            <div class="butterfly one">
+                🦋
+            </div>
+
+
+            <div class="butterfly two">
+                🦋
+            </div>
+
+
+            <div class="sign">
+
+                You're amazing
+
+                <br>
+
+                ❤️
+
+            </div>
+
+
+            <div class="shine">
+
+                Keep shining
+
+                <br>
+
+                always ✨
+
+            </div>
+
+
+            <!-- FLOWER POT -->
+
+            <div class="flower-pot">
+
+                <div class="tulip">
+                    🌷
+                </div>
+
+                <div class="pot"></div>
+
+            </div>
+
+
+            <!-- WATERING CAN -->
+
+            <div class="watering">
+                🪣
+            </div>
+
+
+            <!-- NOTE -->
+
+            <div class="note">
+
+                There's a little more to you
+
+                <br>
+
+                than what the world sees.
+
+                <br>
+
+                <b style="color:#c95d7f;">
+                    Never forget that. 🌷
+                </b>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FINAL -->
+
+        <div class="final">
+
+            This little garden is
+
+            <br>
+
+            <b>
+                something creativity 💖
+            </b>
+
+        </div>
+
+
+        <div style="
+            font-size:42px;
+            margin-top:15px;
+        ">
+
+            🌸 🌷 🌼 🌺 🌸
+
+        </div>
+
+
+        <div style="
+            color:#c94f7c;
+            font-size:18px;
+            margin-top:20px;
+        ">
+
+            GOOD NIGHT 🌉 TAKE CARE🌼
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =========================================
+   SURPRISE BUTTON
+========================================= */
+
+function showSurprise() {
+
+    /* Get elements */
+
+    const surprise =
+        document.getElementById("surprise");
+
+    const button =
+        document.getElementById("surpriseButton");
+
+
+    /* Show surprise */
+
+    surprise.style.display = "block";
+
+
+    /* Change button */
+
+    button.innerHTML =
+        "Your garden is blooming... 🌷💗";
+
+    button.disabled = true;
+
+
+    /* =====================================
+       EMOJIS
+    ===================================== */
+
+    const emojis = [
+
+        "🌸",
+        "🌷",
+        "🌼",
+        "🌺",
+        "🌻",
+        "💖",
+        "💗",
+        "💕",
+        "✨",
+        "🦋"
+
+    ];
+
+
+    /* =====================================
+       CREATE EMOJI BURST
+    ===================================== */
+
+    for (
+        let i = 0;
+        i < 40;
+        i++
+    ) {
+
+        const emoji =
+            document.createElement("div");
+
+
+        emoji.className =
+            "magic";
+
+
+        /* Random emoji */
+
+        emoji.innerHTML =
+            emojis[
+                Math.floor(
+                    Math.random() *
+                    emojis.length
+                )
+            ];
+
+
+        /* Random screen position */
+
+        emoji.style.left =
+            Math.random() * 100 + "vw";
+
+
+        emoji.style.top =
+            Math.random() * 80 + "vh";
+
+
+        /* Random size */
+
+        emoji.style.fontSize =
+            (20 +
+            Math.random() * 25) + "px";
+
+
+        /* Random animation speed */
+
+        emoji.style.animationDuration =
+            (1.8 +
+            Math.random() * 1.5) + "s";
+
+
+        /* Add to page */
+
+        document.body.appendChild(emoji);
+
+
+        /* Remove after animation */
+
+        setTimeout(function() {
+
+            emoji.remove();
+
+        }, 3500);
+
+    }
+
+
+    /* =====================================
+       EXTRA FLOWER RAIN
+    ===================================== */
+
+    setTimeout(function() {
+
+        for (
+            let i = 0;
+            i < 25;
+            i++
+        ) {
+
+            const flower =
+                document.createElement("div");
+
+
+            flower.className =
+                "magic";
+
+
+            flower.innerHTML =
+                emojis[
+                    Math.floor(
+                        Math.random() *
+                        emojis.length
+                    )
+                ];
+
+
+            flower.style.left =
+                Math.random() * 100 + "vw";
+
+
+            flower.style.top =
+                "-40px";
+
+
+            flower.style.fontSize =
+                (18 +
+                Math.random() * 20) + "px";
+
+
+            flower.style.animation =
+                "rain "
+                + (2 +
+                Math.random() * 2)
+                + "s linear forwards";
+
+
+            document.body.appendChild(flower);
+
+
+            setTimeout(function() {
+
+                flower.remove();
+
+            }, 4500);
+
+        }
+
+    }, 500);
+
+
+    /* =====================================
+       SCROLL TO GARDEN
+    ===================================== */
+
+    setTimeout(function() {
+
+        surprise.scrollIntoView({
+
+            behavior: "smooth",
+
+            block: "start"
+
+        });
+
+    }, 700);
+
+}
+
+</script>
+
+
+<style>
+
+/* Extra falling animation */
+
+@keyframes rain {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+    }
+
+    20% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(115vh)
+            rotate(360deg);
+
+    }
+
+}
+
+</style>
+
+</body>
+</html>
